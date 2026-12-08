@@ -8,8 +8,8 @@ pre: " <b> 3. </b> "
 
 This section will list and introduce the blogs you have posted to [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). For example:
 
-###  [Blog 1 - SESSION POLICIES IN AMAZON EKS POD IDENTITY](3.1-Blog1/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+### [Blog 1 - Multi-Layer API Protection with AWS WAF and Amazon API Gateway Throttling](3.1-Blog1/)
+This blog explains how to build a Defense-in-Depth architecture combining AWS WAF (Managed Rules and Rate-based Rules) to filter SQLi/XSS attacks and bot spam at Layer 7 with Amazon API Gateway Throttling (Token Bucket) to regulate request traffic before it reaches the backend, along with cost optimization tips, common configuration pitfalls, and a hands-on verification lab.
 
 ###  [Blog 2 - ...](3.2-Blog2/)
 This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
