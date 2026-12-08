@@ -142,4 +142,10 @@ Sự kiện đã giúp em có một góc nhìn rộng mở và sâu sắc hơn v
 
 ## 7. Một số hình ảnh sự kiện
 
-*(Sẽ cập nhật ảnh check-in tham gia sự kiện sau)*
+![Ảnh chụp chung với Tiến sĩ Werner Vogels và các bạn tham dự buổi Fireside Chat tại AWS](/images/4-EventParticipated/4.1-Event1/group-photo.jpg)
+
+*Ảnh chụp chung với Tiến sĩ Werner Vogels và các bạn tham dự buổi Fireside Chat tại AWS.*
+
+![Thẻ Visitor Pass dùng để vào văn phòng AWS](/images/4-EventParticipated/4.1-Event1/visitor-pass.jpg)
+
+*Thẻ Visitor Pass dùng để vào văn phòng AWS.*

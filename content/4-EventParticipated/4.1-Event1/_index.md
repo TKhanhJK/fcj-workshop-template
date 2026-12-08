@@ -146,4 +146,10 @@ Overall, the event gave me a broader perspective on cloud computing and software
 
 ## 7. Some Event Photos
 
-*(To be updated with photos / Sẽ cập nhật hình ảnh sau)*
+![Group photo with Dr. Werner Vogels and attendees at the AWS Fireside Chat](/images/4-EventParticipated/4.1-Event1/group-photo.jpg)
+
+*Group photo with Dr. Werner Vogels and attendees at the AWS Fireside Chat.*
+
+![Visitor Pass used to enter the AWS office](/images/4-EventParticipated/4.1-Event1/visitor-pass.jpg)
+
+*The Visitor Pass used to enter the AWS office.*
