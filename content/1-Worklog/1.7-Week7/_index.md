@@ -29,8 +29,6 @@ pre: " <b> 1.7. </b> "
 
 ### Week 7 Achievements:
 
-*To be updated after completing the planned learning activities and hands-on practices.*
-
 Expected outcomes:
 
 - Understand the main stages of an AWS migration.

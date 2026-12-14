@@ -27,8 +27,6 @@ pre: " <b> 1.5. </b> "
 
 ### Kết quả đạt được tuần 5:
 
-*Sẽ cập nhật sau khi hoàn thành các hoạt động học tập và bài thực hành đã đề ra.*
-
 Kết quả kỳ vọng đạt được:
 
 - Nắm vững mô hình Serverless Computing trên nền tảng AWS.

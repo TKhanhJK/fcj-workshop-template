@@ -30,8 +30,6 @@ pre: " <b> 1.8. </b> "
 
 ### Week 8 Achievements:
 
-*To be updated after completing the planned learning activities and hands-on practices.*
-
 Expected outcomes:
 
 - Understand the role of AWS Systems Manager in AWS operations.

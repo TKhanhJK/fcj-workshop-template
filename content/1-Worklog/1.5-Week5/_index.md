@@ -27,8 +27,6 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Achievements:
 
-*To be updated after completing the planned learning activities and hands-on practices.*
-
 Expected outcomes:
 
 - Understand the Serverless Computing model.

@@ -26,8 +26,6 @@ pre: " <b> 1.4. </b> "
 
 ### Week 4 Achievements:
 
-*To be updated after completing the planned learning activities and hands-on practices.*
-
 Expected outcomes:
 
 - Monitor EC2 resources using Amazon CloudWatch.

@@ -30,8 +30,6 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Achievements:
 
-*To be updated after completing the planned learning activities and hands-on practices.*
-
 Expected outcomes:
 
 - Understand the fundamentals and benefits of containerization.

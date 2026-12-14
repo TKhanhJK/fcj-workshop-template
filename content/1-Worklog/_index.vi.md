@@ -19,4 +19,4 @@ Worklog ghi nhận lại tiến độ thực tập chi tiết theo từng tuần
 * **Tuần 9:** [Tích hợp quy trình Serverless (AWS Lambda, Amazon S3 và Amazon DynamoDB)](1.9-week9/)
 * **Tuần 10:** [Bảo mật & Độ tin cậy nâng cao (IAM Permission Boundary & Conditions, AWS WAF, AWS Backup và VPC Peering)](1.10-week10/)
 * **Tuần 11:** [Container hóa & Điều phối Container (Docker, Amazon ECS và AWS Fargate)](1.11-week11/)
-* **Tuần 12:** [Worklog Tuần 12](1.12-week12/)
+* **Tuần 12:** [Data Lake, Phân tích Dữ liệu (S3, AWS Glue, Athena, QuickSight) và Machine Learning (Amazon SageMaker)](1.12-week12/)

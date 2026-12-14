@@ -30,8 +30,6 @@ pre: " <b> 1.11. </b> "
 
 ### Kết quả đạt được tuần 11:
 
-*Sẽ cập nhật sau khi hoàn thành các hoạt động học tập và bài thực hành đã đề ra.*
-
 Kết quả kỳ vọng đạt được:
 
 - Hiểu rõ kiến thức nền tảng và lợi ích của container hóa (containerization).

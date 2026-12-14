@@ -19,4 +19,4 @@ The Worklog records detailed weekly internship progress throughout the **First C
 * **Week 9:** [Serverless Workflow Integration (AWS Lambda, Amazon S3, and Amazon DynamoDB)](1.9-week9/)
 * **Week 10:** [Advanced Security & Reliability (IAM Permission Boundary & Conditions, AWS WAF, AWS Backup, and VPC Peering)](1.10-week10/)
 * **Week 11:** [Containerization & Orchestration (Docker, Amazon ECS, and AWS Fargate)](1.11-week11/)
-* **Week 12:** [Week 12 Worklog](1.12-week12/)
+* **Week 12:** [Data Lake, Data Analytics (S3, AWS Glue, Athena, QuickSight), and Machine Learning (Amazon SageMaker)](1.12-week12/)

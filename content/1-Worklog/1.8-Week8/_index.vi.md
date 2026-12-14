@@ -30,8 +30,6 @@ pre: " <b> 1.8. </b> "
 
 ### Kết quả đạt được tuần 8:
 
-*Sẽ cập nhật sau khi hoàn thành các hoạt động học tập và bài thực hành đã đề ra.*
-
 Kết quả kỳ vọng đạt được:
 
 - Hiểu rõ vai trò của AWS Systems Manager trong công tác vận hành trên AWS.

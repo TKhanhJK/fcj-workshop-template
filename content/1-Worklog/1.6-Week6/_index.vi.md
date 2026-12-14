@@ -27,8 +27,6 @@ pre: " <b> 1.6. </b> "
 
 ### Kết quả đạt được tuần 6:
 
-*Sẽ cập nhật sau khi hoàn thành các hoạt động học tập và bài thực hành đã đề ra.*
-
 Kết quả kỳ vọng đạt được:
 
 - Hiểu rõ mục đích và kiến trúc vận hành của EC2 Auto Scaling.

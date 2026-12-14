@@ -26,8 +26,6 @@ pre: " <b> 1.3. </b> "
 
 ### Kết quả đạt được tuần 3:
 
-*Sẽ cập nhật sau khi hoàn thành các hoạt động học tập và bài thực hành đã đề ra.*
-
 Kết quả kỳ vọng đạt được:
 
 - Phân biệt rõ sự khác nhau giữa Amazon S3, EBS và EFS.

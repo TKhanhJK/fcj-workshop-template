@@ -30,8 +30,6 @@ pre: " <b> 1.10. </b> "
 
 ### Week 10 Achievements:
 
-*To be updated after completing the planned learning activities and hands-on practices.*
-
 Expected outcomes:
 
 - Understand the purpose of IAM Permission Boundaries.

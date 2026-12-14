@@ -26,8 +26,6 @@ pre: " <b> 1.3. </b> "
 
 ### Week 3 Achievements:
 
-*To be updated after completing the planned learning activities and hands-on practices.*
-
 Expected outcomes:
 
 - Understand the differences between Amazon S3, EBS, and EFS.

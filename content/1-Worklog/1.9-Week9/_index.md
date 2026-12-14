@@ -30,8 +30,6 @@ pre: " <b> 1.9. </b> "
 
 ### Week 9 Achievements:
 
-*To be updated after completing the planned learning activities and hands-on practices.*
-
 Expected outcomes:
 
 - Understand the interaction between Lambda, S3, and DynamoDB in a serverless architecture.

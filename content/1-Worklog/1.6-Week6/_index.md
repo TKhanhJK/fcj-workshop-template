@@ -27,8 +27,6 @@ pre: " <b> 1.6. </b> "
 
 ### Week 6 Achievements:
 
-*To be updated after completing the planned learning activities and hands-on practices.*
-
 Expected outcomes:
 
 - Understand the purpose and architecture of EC2 Auto Scaling.

@@ -30,8 +30,6 @@ pre: " <b> 1.9. </b> "
 
 ### Kết quả đạt được tuần 9:
 
-*Sẽ cập nhật sau khi hoàn thành các hoạt động học tập và bài thực hành đã đề ra.*
-
 Kết quả kỳ vọng đạt được:
 
 - Hiểu rõ sự tương tác giữa Lambda, S3 và DynamoDB trong kiến trúc serverless.
