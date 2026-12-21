@@ -15,7 +15,11 @@ Trong suốt quá trình thực tập, em đã tích cực tham gia các sự ki
 
 ---
 
-### [Event 2](4.2-Event2/)
-&emsp;**Tên sự kiện:** Đang cập nhật
+### [Event 2: The Software Factory: What It Means for the Next Generation](4.2-Event2/)
+&emsp;**Tên sự kiện:** The Software Factory: What It Means for the Next Generation — Workshop *“Từ Coding Agent đến Software Factory” (From Coding Agents towards the Software Factory)*
+
+&emsp;**Thời gian:** Thứ Bảy, ngày 19/12/2026 (9:00 – 12:00 GMT+7)
+
+&emsp;**Địa điểm:** Tháp Tài chính Bitexco, Số 2 Đường Hải Triều, Bến Nghé, Quận 1, TP. Hồ Chí Minh
 
 &emsp;**Vai trò trong sự kiện:** Người tham dự 

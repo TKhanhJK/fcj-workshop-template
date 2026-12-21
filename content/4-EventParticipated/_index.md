@@ -15,7 +15,11 @@ During my internship, I participated in professional and community events to bro
 
 ---
 
-### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** To be updated  
+### [Event 2: The Software Factory: What It Means for the Next Generation](4.2-Event2/)  
+&emsp;**Event Name:** The Software Factory: What It Means for the Next Generation — Workshop *“From Coding Agents towards the Software Factory”*  
+
+&emsp;**Date & Time:** Saturday, December 19, 2026 (9:00 AM – 12:00 PM GMT+7)  
+
+&emsp;**Location:** Bitexco Financial Tower, 2 Hai Trieu, Ben Nghe, District 1, Ho Chi Minh City  
 
 &emsp;**Role:** Attendee  

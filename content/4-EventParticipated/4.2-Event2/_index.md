@@ -1,126 +1,120 @@
 ---
 title: "Event 2"
-date: 2024-01-01
-weight: 1
+date: 2026-12-19
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# The Software Factory: What It Means for the Next Generation
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+## 1. Event Overview & Objectives
 
-### Event Objectives
+- **Event Name:** The Software Factory: What It Means for the Next Generation
+- **Workshop Topic:** *From Coding Agents towards the Software Factory*
+- **Date & Time:** Saturday, December 19, 2026, 9:00 AM – 12:00 PM (GMT+7)
+- **Location:** Bitexco Financial Tower, 2 Hai Trieu Street, Ben Nghe Ward, District 1, Ho Chi Minh City, Vietnam
+- **Hosts:** Dương Phúc Khang & Thien Lu
+- **Event Page:** [Luma Event Link](https://luma.com/vprex4yt)
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+*"When AI writes almost all the code, what is left for engineers to do?"* — This central question guided the 3-hour workshop **"From Coding Agents towards the Software Factory"**. The session opened with two deliberately provocative questions: **Should code no longer be written by humans?** and **Should code no longer be reviewed by humans?**
 
-### Speakers
+The main objectives were:
+- Understand how AI coding agents are transforming modern software development and shifting engineering bottlenecks.
+- Analyze the fundamental architectural, operational, and organizational trade-offs when adopting agentic workflows.
+- Explore the **Software Factory** operating model, governance gates, and real-world enterprise implementations.
+- Identify the essential competencies required for the next generation of software engineers in an AI-native era.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+## 2. Speakers
 
-### Key Highlights
+- **Mr. Anurag (Anu)** – CEO, DurrowJones
+- **Mr. Nguyễn Hoài Nhân** – AI Engineering Lead, DurrowJones
 
-#### Identifying the drawbacks of legacy application architecture
+Both speakers walked attendees through the practical evolution from individual coding agents to production-grade software factories, grounded in real delivery experience with European enterprise clients.
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+## 3. Key Highlights
 
-#### Transitioning to modern application architecture – Microservices
+### 3.1. Part 1: Agents Write Code, Verification Is the Bottleneck
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+As AI becomes capable of producing code rapidly, the primary constraint in software delivery has fundamentally shifted:
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+- **Evolution of bottlenecks:** The bottleneck moved from **infrastructure** (pre-2001) to **people** (2001–2022), and now to **trust and governance**, because AI generates code faster than humans can reliably review it.
+- **The Outer Harness:** While the two inner layers (the foundation model and tools like Claude Code) are built by model providers such as Anthropic, engineers create leverage by designing the **outer harness** around the agent: `CLAUDE.md`, **Skills**, **MCP**, **Hooks**, and **Governance**.
+- **Loop Design over Ad-hoc Prompting:** Instead of manually crafting isolated prompts, engineers should design structured execution loops (**Goal → Act → Observe → Adjust → Stop**) with clear objectives and deliver the right context at the exact right time.
+- **Model Selection:** Accurately choosing the right model for each task is critical when operating AI agents effectively.
+- **Emerging Risks:** Teams must actively guard against the **speed gap**, **security gap**, **compliance gap**, **cost gap**, **comprehension debt**, and **intent debt** — with the single biggest danger being **"cognitive surrender"** (stopping critical thinking and blindly trusting everything AI says).
 
-#### Domain-Driven Design (DDD)
+### 3.2. Part 2: Five Core Trade-offs
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+There is no universal formula for agentic engineering; teams must choose the right balance according to their project context across five key trade-offs:
 
-#### Event-Driven Architecture
+1. **Speed vs. Quality:** Generating code rapidly is not true speed if the resulting codebase becomes unmaintainable.
+2. **Autonomy vs. Control:** The more autonomous AI agents become, the less visibility humans retain — raising the crucial question of who decides where the boundary sits.
+3. **Code Generation vs. Verification:** Generating code is cheap, while verifying it is expensive. Crucially, the party that writes the code should never be the sole party verifying it.
+4. **Power vs. Safety:** Illustrated by **PostHog**, which initially built 44 fixed tools for agents before evolving to let agents write and run code dynamically inside isolated sandboxes.
+5. **Productivity vs. Learning:** When AI takes over entry-level coding work, how will junior engineers build real-world engineering judgment?
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+### 3.3. Part 3: The Software Factory
 
-#### Compute Evolution
+The **Software Factory** moves most manual development steps into safe, repeatable infrastructure:
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+- **Factory Infrastructure:** Work items flow in from a structured queue, each agent executes in an isolated environment, and automated verification runs before changes ever reach human review.
+- **Shifting Competitive Advantage:** Referencing **Guillermo Rauch (CEO of Vercel)**, competitive advantage is shifting from the code a company has already written to the *factory* that continuously produces and verifies code.
+- **From Dark Factory to Business Governance:** **StrongDM** popularized an extreme model where humans write specifications and scenarios while agents iterate until tests pass under two rules: *"no human writes code, no human reviews code."* **DurrowJones** extends this with **Rule 3: Business must approve.**
+- **DurrowJones's Production Factory:** Already launched for several European clients, the pipeline runs through **Interview → Triage → Plan → Test-Driven → Build → Review → UAT → Release → Production**, guarded by **five human approval gates** (*Product Owner, Architect, Developer, Product Owner, and Release Manager*).
+- **Context-Driven Autonomy:** Highly customized, rule-heavy, high-risk systems should keep more human gates, whereas standardized, low-risk applications can safely operate with higher autonomy. The practical principle is to **start with more gates and only remove them once trust in the output is proven**.
 
-#### Amazon Q Developer
+### 3.4. Part 4: The Next Generation of Engineers
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+The speakers highlighted three core capabilities every next-generation engineer needs, illustrated through a concrete case study: building a **single-item refund feature** ($20 item inside a $60 order).
 
-### Key Takeaways
+- **Systems Thinking:** Seeing beyond the isolated endpoint to understand how a refund affects payments, inventory, the financial ledger, and customer notifications — and recording key architectural choices as ADRs (e.g., *"a refund is an append-only new record, never an in-place edit of the original record"*).
+- **Engineering Judgment:** Recognizing that **12 green tests do not mean the feature is complete**. Careful validation showed only **2 out of 4 acceptance criteria (AC)** were actually proven — exposing a critical bug where an order with a 10% discount refunded $20 instead of $18. Therefore, the verifying party must never be the same agent that wrote the code.
+- **System Ownership:** Leaving clear **as-built notes**, **decision logs**, and **runbooks** behind so that if a production incident happens at 2:00 AM, the on-call engineer can resolve it without needing to call the original author.
 
-#### Design Mindset
+## 4. Key Takeaways
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+**Engineering & AI Workflow Mindset**
+- Code generation is no longer the scarce resource; **verification, governance, and intent clarity** are now the true bottlenecks.
+- Effective AI engineering means building the **outer harness** (rules, skills, MCP, hooks, verification loops) rather than relying on one-off prompts.
+- Independent verification is mandatory: never rely solely on the code-writing agent to validate its own work.
+- Guarding against **cognitive surrender** is essential — engineers must stay critically engaged with architecture, edge cases, and business logic.
 
-#### Technical Architecture
+**Software Factory & Governance**
+- Autonomy should be earned incrementally: begin with strong human-in-the-loop approval gates and relax them only when reliability is demonstrably proven.
+- Even in highly automated software factories, **business approval** and clear accountability remain non-negotiable.
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+**Core Message**
+> Tomorrow's engineers may write less code, but they must make more decisions about *what* to build, direct *how* it is built, and take full accountability for the outcomes delivered.
 
-#### Modernization Strategy
+## 5. Applying to Work
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+The insights from this workshop directly inform how I approach cloud projects and AI-assisted development during my internship and future career:
 
-### Applying to Work
+- **Harness & Context Engineering:** Structure project instructions (such as repository guidelines, reusable skills, and clear specifications) so AI coding tools operate with accurate context and clear stopping criteria.
+- **Rigorous Verification:** Never stop at passing unit tests; verify business acceptance criteria and edge cases (such as discounts, partial refunds, and state consistency) independently from the generation step.
+- **Architecture & Documentation:** Practice writing concise **ADRs (Architecture Decision Records)**, decision logs, and operational runbooks for cloud and backend services so systems remain maintainable and operable.
+- **Risk-Aware AI Adoption:** Balance speed with maintainability and security, especially when working on high-risk logic such as financial transactions, IAM permissions, or data integrity.
+- **Continuous Judgment Building:** Use AI to accelerate execution while deliberately studying the underlying systems so productivity gains never come at the expense of deep engineering understanding.
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+## 6. Event Experience
 
-### Event Experience
+Attending **“The Software Factory: What It Means for the Next Generation”** at Bitexco Financial Tower was an eye-opening experience that built directly on the themes from my first event with Dr. Werner Vogels. Where the first event emphasized the *Renaissance Developer* qualities of system thinking and ownership, this workshop showed concretely how those exact traits translate into real production workflows when AI agents write most of the code.
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+I was especially impressed by the practical **$20 single-item refund** case study — seeing how 12 passing tests still hid a real business-logic bug (refunding $20 instead of $18 on a 10% discounted order) made the concepts of *comprehension debt*, *engineering judgment*, and *independent verification* immediately tangible. Likewise, seeing DurrowJones's real 9-stage Software Factory with 5 human approval gates demystified how enterprises actually balance AI speed with real-world compliance and risk.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+Overall, the workshop reshaped how I think about my growth as a software engineer: the goal is not to compete with AI on typing speed, but to sharpen systems thinking, architectural judgment, and end-to-end ownership.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+## 7. Some Event Photos
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+![Speaker Mr. Anurag presenting "AI here means Coding Agent" during the workshop at the AWS office](/images/4-EventParticipated/4.2-Event2/workshop-session.jpg)
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+*Mr. Anurag (CEO of DurrowJones) presenting the "AI here means Coding Agent" session at the AWS Vietnam office.*
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+![Check-in photo at the AWS office event hall before the workshop](/images/4-EventParticipated/4.2-Event2/check-in.jpg)
 
-#### Some event photos
-*Add your event photos here*  
+*Check-in photo at the AWS office event hall in Bitexco Financial Tower before the workshop.*
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+![Visitor Pass used to enter the AWS office for Event 2](/images/4-EventParticipated/4.2-Event2/visitor-pass.jpg)
+
+*The Visitor Pass used to enter the AWS office at Bitexco Financial Tower.*

@@ -1,125 +1,117 @@
 ---
-title: "Event 2"
-date: 2024-01-01
-weight: 1
+title: "Sự kiện 2"
+date: 2026-12-19
+weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# Sự kiện 2: The Software Factory: What It Means for the Next Generation
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+## 1. Tổng quan & Mục đích của sự kiện
 
-### Mục Đích Của Sự Kiện
+- **Tên sự kiện:** The Software Factory: What It Means for the Next Generation
+- **Chủ đề workshop:** *Từ Coding Agent đến Software Factory (From Coding Agents towards the Software Factory)*
+- **Thời gian:** Thứ Bảy, ngày 19/12/2026 (9:00 – 12:00 GMT+7)
+- **Địa điểm:** Tháp Tài chính Bitexco, Số 2 Đường Hải Triều, Bến Nghé, Quận 1, TP. Hồ Chí Minh
+- **Đơn vị/Người tổ chức:** Dương Phúc Khang & Thien Lu
+- **Trang sự kiện:** [Liên kết sự kiện trên Luma](https://luma.com/vprex4yt)
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+*"Khi AI viết gần hết code, kỹ sư còn lại gì để làm?"* — Đây là câu hỏi xuyên suốt buổi workshop kéo dài 3 giờ sáng nay với chủ đề **"From Coding Agents towards the Software Factory"**. Buổi chia sẻ mở đầu bằng hai câu hỏi đầy tính gợi mở và tranh luận: **Code có nên không do con người viết?** và **Có nên không do con người review?**
 
-### Danh Sách Diễn Giả
+Các mục tiêu chính của sự kiện bao gồm:
+- Tìm hiểu cách các coding agent đang thay đổi quy trình phát triển phần mềm và làm dịch chuyển nút thắt kỹ thuật.
+- Phân tích những sự đánh đổi cốt lõi về tốc độ, chất lượng, quyền tự chủ, an toàn và khả năng học hỏi khi ứng dụng AI Agent.
+- Khám phá mô hình **Software Factory**, các cổng kiểm soát (governance gates) và kinh nghiệm triển khai thực tế cho khách hàng doanh nghiệp.
+- Xác định các năng lực cốt lõi mà thế hệ kỹ sư phần mềm tiếp theo cần xây dựng trong kỷ nguyên AI.
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+## 2. Diễn giả
 
-### Nội Dung Nổi Bật
+- **Mr. Anurag (Anu)** – CEO tại DurrowJones
+- **Mr. Nguyễn Hoài Nhân** – AI Engineering Lead tại DurrowJones
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+Hai diễn giả đã dẫn dắt người tham dự đi từ thực tế ứng dụng coding agent trong phát triển phần mềm, sang kiến trúc mô hình Software Factory thực chiến, và đúc kết thành những năng lực thiết yếu của người kỹ sư hiện đại.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+## 3. Nội dung nổi bật
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+### 3.1. Phần 1: Agent viết code, nút thắt là kiểm chứng
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+Khi AI có thể sinh ra lượng mã nguồn lớn trong thời gian rất ngắn, điểm nghẽn của ngành phần mềm đã thay đổi rõ rệt:
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+- **Sự dịch chuyển của nút thắt:** Nút thắt đã dịch chuyển từ **hạ tầng** (trước năm 2001) sang **con người** (2001–2022), và hiện nay là **niềm tin và quản trị (trust & governance)**, bởi AI sinh code nhanh hơn khả năng review của con người.
+- **Lớp vỏ kiểm soát bên ngoài (Outer Harness):** Trong khi hai lớp lõi bên trong (foundation model và công cụ như Claude Code) do các đơn vị như Anthropic xây dựng, kỹ sư phần mềm làm việc ở lớp **outer harness** xung quanh agent: `CLAUDE.md`, **Skills**, **MCP**, **Hooks** và **Governance**.
+- **Thiết kế vòng lặp thay vì viết prompt rời rạc:** Thay vì viết từng câu prompt đơn lẻ, kỹ sư cần thiết kế vòng lặp vận hành có cấu trúc (**Goal → Act → Observe → Adjust → Stop**) với mục tiêu rõ ràng, đồng thời cung cấp đúng ngữ cảnh (context) vào đúng thời điểm.
+- **Lựa chọn model phù hợp:** Việc chọn đúng mô hình AI cho từng tác vụ là yếu tố quan trọng khi vận hành AI Agent.
+- **Các rủi ro cần cảnh giác:** Đội ngũ phát triển phải đối mặt với hàng loạt rủi ro như **speed gap** (khoảng cách tốc độ), **security gap** (lỗ hổng bảo mật), **compliance gap** (rủi ro tuân thủ), **cost gap** (chi phí), **comprehension debt** (nợ hiểu biết), **intent debt** (nợ ý định thiết kế) — và lớn nhất là **"cognitive surrender"** (từ bỏ tư duy phản biện, tin tưởng tuyệt đối vào mọi thứ AI đưa ra).
 
-#### Domain-Driven Design (DDD)
+### 3.2. Phần 2: Năm sự đánh đổi
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+Không có một công thức chung cho mọi đội ngũ; mỗi dự án cần lựa chọn mức độ cân bằng phù hợp theo bối cảnh thực tế qua năm sự đánh đổi:
 
-#### Event-Driven Architecture
+1. **Tốc độ vs Chất lượng:** Code ra nhanh nhưng khó bảo trì thì chưa chắc đã là nhanh thật.
+2. **Tự chủ vs Kiểm soát:** AI càng tự chủ thì con người càng ít nhìn thấy bên trong — vậy ranh giới quyền hạn sẽ do ai quyết định?
+3. **Sinh code vs Kiểm chứng:** Sinh code ngày càng rẻ, nhưng kiểm chứng lại rất đắt; bên viết code không nên là bên duy nhất đứng ra kiểm tra.
+4. **Sức mạnh vs An toàn:** Dẫn chứng từ **PostHog** — ban đầu họ xây dựng 44 công cụ cố định cho agent, sau đó chuyển sang cho phép agent tự viết và thực thi code trong môi trường **sandbox** cô lập.
+5. **Năng suất vs Học hỏi:** Khi AI đảm nhận gần hết các đầu việc cơ bản ở cấp độ đầu vào, các kỹ sư trẻ (junior) sẽ rèn luyện khả năng phán đoán kỹ thuật bằng cách nào?
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+### 3.3. Phần 3: Software Factory
 
-#### Compute Evolution
+Mô hình **Software Factory** chuyển phần lớn các bước thủ công sang một hạ tầng vận hành an toàn và có kiểm soát:
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+- **Hạ tầng nhà máy phần mềm:** Công việc đi vào từ hàng đợi (queue), mỗi agent hoạt động trong một môi trường cô lập riêng biệt, và quá trình kiểm chứng tự động (verification) luôn chạy trước khi con người tiến hành review.
+- **Lợi thế cạnh tranh mới:** Dẫn ý của **Guillermo Rauch (CEO Vercel)**, lợi thế cạnh tranh đang dịch chuyển từ bản thân đoạn code đã viết sang chính *nhà máy* có khả năng sản xuất và kiểm chứng code liên tục.
+- **Từ StrongDM đến Luật 3 của DurrowJones:** Tại **StrongDM**, con người viết đặc tả (specs) và kịch bản kiểm thử (scenarios), agent tự lặp cho đến khi chạy đạt yêu cầu theo hai luật: *"không người viết code, không người review code"*. **DurrowJones** bổ sung thêm **Luật 3: Nghiệp vụ (business) phải phê duyệt**.
+- **Software Factory thực tế của DurrowJones:** Đã được ra mắt cho một số khách hàng châu Âu, quy trình gồm các bước **Interview → Triage → Plan → Test-Driven → Build → Review → UAT → Release → Production**, đi kèm **5 cổng do con người phê duyệt** (*Product Owner, Architect, Developer, Product Owner và Release Manager*).
+- **Mức độ tự chủ theo bối cảnh dự án:** Với các ứng dụng tùy biến cao, nhiều quy tắc nghiệp vụ và rủi ro lớn, cần giữ nhiều cổng kiểm duyệt; với các ứng dụng chuẩn hóa, rủi ro thấp thì có thể tăng mức tự chủ. Nguyên tắc thực tế là **bắt đầu với nhiều cổng kiểm soát và chỉ lược bỏ khi đã thực sự tin tưởng vào chất lượng đầu ra**.
 
-#### Amazon Q Developer
+### 3.4. Phần 4: Thế hệ kỹ sư tiếp theo
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+Ba năng lực cốt lõi mà thế hệ kỹ sư tương lai cần sở hữu được minh họa rất sinh động qua bài toán xây dựng **tính năng hoàn tiền cho một món hàng** ($20 trong một đơn hàng trị giá $60):
 
-### Những Gì Học Được
+- **Tư duy hệ thống (Systems Thinking):** Nhìn thấy rõ một thao tác hoàn tiền sẽ tác động dây chuyền đến thanh toán (payments), tồn kho (inventory), sổ cái kế toán (ledger) và thông báo (notifications); đồng thời ghi nhận các quyết định kiến trúc thành **ADR** (ví dụ: *"hoàn tiền là một bản ghi mới, tuyệt đối không sửa đè lên bản ghi cũ"*).
+- **Phán đoán kỹ thuật (Engineering Judgment):** Hiểu rằng **12 test chạy xanh vẫn chưa đồng nghĩa với việc hoàn thành**. Quá trình kiểm định (validation) chỉ ra rằng mới chỉ chứng minh được **2 trên 4 tiêu chí nghiệm thu (AC)** — phát hiện lỗi nghiêm trọng khi đơn hàng được giảm giá 10% lại bị hoàn $20 thay vì $18. Vì vậy, bên kiểm tra không bao giờ được là chính agent đã viết đoạn code đó.
+- **Làm chủ hệ thống (System Ownership):** Để lại đầy đủ **as-built note**, **decision log** và **runbook** vận hành, đảm bảo khi hệ thống gặp sự cố lúc 2 giờ sáng, người trực vẫn có thể xử lý được mà không cần phải gọi điện cho tác giả ban đầu.
 
-#### Tư Duy Thiết Kế
+## 4. Bài học rút ra
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+**Tư duy kỹ thuật và vận hành AI Agent:**
+- Viết code không còn là điểm nghẽn lớn nhất; **kiểm chứng, quản trị và làm rõ yêu cầu** mới là yếu tố quyết định chất lượng phần mềm.
+- Kỹ sư cần tập trung thiết kế **outer harness** (quy tắc, skills, MCP, hooks, vòng lặp kiểm chứng) và cấp đúng ngữ cảnh thay vì chỉ dừng ở mức prompt thủ công.
+- Kiểm chứng phải độc lập với quá trình sinh code, và luôn cảnh giác trước hội chứng **cognitive surrender** để không đánh mất tư duy phản biện kỹ thuật.
 
-#### Kiến Trúc Kỹ Thuật
+**Quản trị quy trình theo mô hình Software Factory:**
+- Mức độ tự chủ của AI cần được mở rộng từng bước dựa trên độ tin cậy thực tế, bắt đầu từ nhiều cổng kiểm duyệt và có sự phê duyệt từ phía nghiệp vụ (business).
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+**Thông điệp cốt lõi:**
+> Kỹ sư của ngày mai có thể viết ít code hơn, nhưng phải quyết định nhiều hơn *cái gì* cần xây, chỉ đạo *cách* xây và chịu trách nhiệm đến cùng về kết quả giao ra.
 
-#### Chiến Lược Hiện Đại Hóa
+## 5. Ứng dụng vào công việc và học tập
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+Những kiến thức thực tiễn từ workshop sẽ được em áp dụng trực tiếp vào quá trình thực tập, học tập và các dự án phần mềm sắp tới:
 
-### Ứng Dụng Vào Công Việc
+- **Thiết kế ngữ cảnh & vòng lặp làm việc với AI:** Tổ chức rõ tài liệu đặc tả, quy chuẩn dự án và tiêu chí hoàn thành trước khi giao việc cho coding agent, đồng thời chọn model phù hợp với từng loại tác vụ.
+- **Kiểm chứng độc lập và chặt chẽ:** Không chủ quan khi unit test đã xanh; luôn đối chiếu lại đầy đủ các tiêu chí nghiệm thu (AC) và các trường hợp biên nghiệp vụ (như giảm giá, hoàn tiền một phần, tính toàn vẹn dữ liệu).
+- **Ghi chép kiến trúc và vận hành:** Rèn luyện thói quen viết **ADR**, nhật ký quyết định (decision log) và **runbook** cho các dịch vụ cloud/backend nhằm nâng cao tính sẵn sàng vận hành và khả năng bảo trì.
+- **Cân bằng giữa năng suất và học hỏi:** Tận dụng AI để tăng tốc độ triển khai nhưng vẫn chủ động đào sâu hiểu bản chất hệ thống, tránh phụ thuộc mù quáng vào AI.
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+## 6. Trải nghiệm và cảm nhận về sự kiện
 
-### Trải nghiệm trong event
+Tham gia sự kiện **“The Software Factory: What It Means for the Next Generation”** tại Tháp Tài chính Bitexco là một trải nghiệm vô cùng giá trị và thực tế. Điều thú vị là nội dung buổi workshop lần này có sự kết nối rất chặt chẽ với buổi Fireside Chat cùng Tiến sĩ Werner Vogels trước đó: nếu sự kiện đầu tiên nhấn mạnh các phẩm chất của *"Renaissance Developer"* như tư duy hệ thống và tinh thần làm chủ, thì workshop lần này đã chỉ ra rất rõ những phẩm chất ấy được vận dụng cụ thể ra sao trong quy trình sản xuất phần mềm thời đại AI Agent.
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+Em đặc biệt ấn tượng với ví dụ thực tế về tính năng **hoàn tiền một món hàng ($20 trong đơn $60)** — chỉ một tình huống nhỏ về mã giảm giá 10% đã cho thấy rõ ràng vì sao 12 test xanh vẫn có thể bỏ lọt lỗi nghiệp vụ nghiêm trọng nếu thiếu phán đoán kỹ thuật và kiểm chứng độc lập. Bên cạnh đó, việc được tìm hiểu mô hình Software Factory 9 giai đoạn với 5 cổng phê duyệt thực tế của DurrowJones cũng giúp em hình dung rõ hơn cách các doanh nghiệp hiện đại kiểm soát rủi ro khi đưa AI vào sản xuất phần mềm.
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+Tổng thể, buổi workshop đã giúp em định hình rõ ràng hơn định hướng phát triển bản thân: thay vì chỉ tập trung vào tốc độ gõ code, người kỹ sư tương lai cần không ngừng rèn luyện tư duy hệ thống, năng lực phán đoán kỹ thuật và tinh thần chịu trách nhiệm trọn vẹn cho sản phẩm mình tạo ra.
 
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
+## 7. Một số hình ảnh sự kiện
 
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
+![Diễn giả Mr. Anurag trình bày phần "AI here means Coding Agent" tại văn phòng AWS](/images/4-EventParticipated/4.2-Event2/workshop-session.jpg)
 
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+*Diễn giả Mr. Anurag (CEO DurrowJones) trình bày nội dung "AI here means Coding Agent" tại văn phòng AWS Việt Nam.*
 
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+![Ảnh check-in tại khu vực hội trường văn phòng AWS trước giờ diễn ra workshop](/images/4-EventParticipated/4.2-Event2/check-in.jpg)
 
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+*Ảnh check-in tại khu vực hội trường văn phòng AWS ở Tháp Tài chính Bitexco trước giờ workshop.*
+
+![Thẻ Visitor Pass dùng để vào văn phòng AWS tham dự sự kiện 2](/images/4-EventParticipated/4.2-Event2/visitor-pass.jpg)
+
+*Thẻ Visitor Pass dùng để vào văn phòng AWS tại Tháp Tài chính Bitexco.*
