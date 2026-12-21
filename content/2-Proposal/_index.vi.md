@@ -20,7 +20,7 @@ Toàn bộ **6 tác vụ định kỳ** (thu thập giá vàng, giá cà phê, t
 - **Live Demo (Amazon EC2 + Elastic IP)**: *(Đang cập nhật URL đang hoạt động hoặc link Video Demo YouTube Unlisted)*
 - **Mã nguồn triển khai AWS (GitHub)**: [https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop](https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop)
 
-### Phân công theo từng phần của workshop
+### Phạm vi triển khai theo từng phần của workshop
 
 | Hạng mục | Nội dung triển khai thực tế |
 |---|---|

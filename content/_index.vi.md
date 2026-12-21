@@ -1,6 +1,6 @@
 ---
 title: "Báo cáo thực tập"
-date: 2027-01-01
+date: 2026-12-21
 weight: 1
 chapter: false
 ---

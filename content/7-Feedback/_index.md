@@ -1,47 +1,50 @@
 ---
 title: "Sharing and Feedback"
-date: 2024-01-01
+date: 2026-12-21
 weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
+Below is my candid reflection on my 3-month experience in the **First Cloud AI Journey (FCAJ)** program, shared with the hope of providing helpful feedback to further strengthen the program for future intern cohorts.
 
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
-
-### Overall Evaluation
+## Overall Evaluation
 
 **1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
+The learning and working environment at FCAJ is open, modern, and encourages strong self-direction. Combining flexible online study with at least 10 on-site sessions over 3 months at the AWS Vietnam office (Bitexco Financial Tower) and community events allowed me to balance university coursework while experiencing a professional enterprise cloud environment firsthand.
 
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+**2. Support from Mentors and Admin Team**  
+The mentors and admin team were consistently supportive, responsive, and generous in sharing real-world industry perspectives. What I appreciated most was the program's emphasis on guiding interns to diagnose issues, refine architectures, and verify results independently on live AWS environments rather than handing out ready-made answers.
 
 **3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
+The internship aligned closely with my Information Technology major while significantly expanding beyond classroom theory into practical cloud engineering — including isolated VPC design, Infrastructure as Code with CloudFormation, Zero-SSH operations via SSM, CloudWatch/SNS observability, and cloud cost optimization.
 
 **4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
+The structured 12-week roadmap progressed smoothly from cloud fundamentals to advanced real-world architecture, reinforced by publishing 3 technical blogs on AWS Study Group and attending in-person industry events (*Fireside Chat with Dr. Werner Vogels* and *The Software Factory* workshop). As a result, I grew both in hands-on AWS engineering and in systems thinking and technical writing.
 
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
+**5. Culture & Team Spirit**  
+The FCAJ intern community fosters a respectful, energetic, and knowledge-sharing culture. Discussing lab challenges and deployment lessons with fellow interns during on-site sessions at Bitexco created a strong sense of belonging and kept me motivated throughout the 12 weeks.
 
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
-
----
-
-### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
+**6. Program Policies & Benefits**  
+The program offers student-friendly scheduling flexibility (online self-paced progress plus a minimum of 10 on-site AWS office sessions over 3 months), a well-curated hands-on lab curriculum, and free access to high-value community workshops and fireside chats with top industry leaders.
 
 ---
 
-### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+## Additional Questions
+
+- **What did you find most satisfying during your internship?**  
+  Four highlights stood out most across these 3 months: (1) independently designing, deploying, and verifying the end-to-end **GoldPulse AWS Workshop** using 4 CloudFormation Stacks in Singapore with roughly 70.4% cost optimization; (2) attending live events at the AWS Bitexco office, including the *Fireside Chat with Dr. Werner Vogels* and DurrowJones's *The Software Factory* workshop; (3) completing the structured 12-week hands-on roadmap and publishing 3 technical blogs on AWS Study Group; and (4) experiencing dedicated support from mentors, admins, and fellow FCAJ interns.
+
+- **What do you think the program should improve for future interns?**  
+  Adding dedicated **live architecture review / office hours sessions** during the final **Proposal and Workshop** phase would make the program even stronger, helping interns receive early feedback on AWS Well-Architected trade-offs, security, and cost optimization before final deployment and report submission.
+
+- **If recommending to a friend, would you suggest they intern here? Why or why not?**  
+  **Definitely yes.** FCAJ is one of the rare student internship programs that combines a structured AWS learning path, real-world cloud deployment experience, technical blogging habits, and direct exposure to world-class technology leaders.
+
+---
+
+## Suggestions & Expectations
+
+- **Suggestion to improve the internship experience:** Schedule 1–2 focused *Architecture Review / Office Hours* sessions around Weeks 8–10 (when interns finalize their Proposals and build their Workshops) so mentors can review each project's architecture directly.
+- **Continuing with the community in the future:** I definitely look forward to staying active in the **AWS Study Group** and **FCAJ** community after my internship — pursuing AWS certifications, joining technical workshops, and sharing my experience to support future student cohorts.
+- **Closing note:** I would like to express my sincere gratitude to the FCAJ mentors, admin team, and all fellow interns for their guidance, encouragement, and support throughout such a rewarding and practical internship journey.
