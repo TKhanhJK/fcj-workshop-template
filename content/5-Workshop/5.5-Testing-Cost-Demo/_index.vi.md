@@ -93,6 +93,6 @@ fields @timestamp, @logStream, @message
 
 {{% notice info %}}
 **Minh chứng Sản phẩm & Kiểm thử Tự động:**
-- **Live Demo / Video:** *(Đang cập nhật link Live Demo đang chạy hoặc Video YouTube Unlisted)*
+- **Video Demo (Google Drive):** [Xem Video Demo hệ thống GoldPulse trên AWS](https://drive.google.com/file/d/1CeLKEYnoqMYVeH1RjeORmffro1xcE315/view?usp=sharing)
 - **Kiểm thử tự động trong repository** (`npm run lint`, `npm run typecheck`, `npm test`): **49/49 test suites (295 tests) PASS** gồm Web API, Crawler, Database, `aws-lambda-cron.test.ts` và `aws-infrastructure.test.ts`.
 {{% /notice %}}

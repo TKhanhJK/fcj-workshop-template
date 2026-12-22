@@ -16,6 +16,7 @@ pre: " <b> 5. </b> "
 | **Dịch vụ AWS tích hợp** | 10 dịch vụ cốt lõi + AWS IAM (VPC, EC2 + EIP, ECR, RDS PostgreSQL 16.16, Lambda, EventBridge Scheduler, SQS DLQ, SSM Parameter Store & Session Manager, CloudWatch, SNS, IAM) |
 | **Mã nguồn GitHub** | [https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop](https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop) |
 | **AWS Pricing Calculator** | [GoldPulse AWS Workshop (ap-southeast-1)](https://calculator.aws/#/estimate?id=b924b1bc6c5d9fd45d6cd434011f56df9a455ddb) ($37.27/tháng On-Demand \| \~$0.00–$3.65/tháng Free Tier) |
+| **Video Demo** | [Xem Video Demo hệ thống GoldPulse trên AWS (Google Drive)](https://drive.google.com/file/d/1CeLKEYnoqMYVeH1RjeORmffro1xcE315/view?usp=sharing) |
 | **Thời lượng thực hành** | 45 – 60 phút (bao gồm dựng 4 stacks, kiểm thử và dọn dẹp tài nguyên) |
 
 {{% notice info %}}

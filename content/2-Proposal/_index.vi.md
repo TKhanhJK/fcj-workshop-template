@@ -17,7 +17,7 @@ Tại **`ap-southeast-1` (Singapore)**, hệ thống **GoldPulse** được tri�
 
 Toàn bộ **6 tác vụ định kỳ** (thu thập giá vàng, giá cà phê, tin tức AI Sentiment, gửi bản tin sáng/tối và nén lịch sử OHLC) được tách sang **Amazon EventBridge Scheduler** kích hoạt **AWS Lambda (`goldpulse-prod-cron-trigger`)**, có hàng đợi lỗi **Amazon SQS Dead-Letter Queue** bảo vệ. Mọi thông tin nhạy cảm lưu dạng `SecureString` trong **AWS SSM Parameter Store**, quản trị EC2 không mở SSH port 22 qua **SSM Session Manager**, và giám sát tập trung qua **Amazon CloudWatch Logs Insights + 3 Alarms → Amazon SNS Email**. Dữ liệu giá, dự báo định lượng và phản hồi từ Trợ lý AI chỉ phục vụ mục đích tham khảo thông tin, không cấu thành khuyến nghị đầu tư tài chính.
 
-- **Live Demo (Amazon EC2 + Elastic IP)**: *(Đang cập nhật URL đang hoạt động hoặc link Video Demo YouTube Unlisted)*
+- **Video Demo (Google Drive)**: [Xem Video Demo hệ thống GoldPulse trên AWS](https://drive.google.com/file/d/1CeLKEYnoqMYVeH1RjeORmffro1xcE315/view?usp=sharing)
 - **Mã nguồn triển khai AWS (GitHub)**: [https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop](https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop)
 
 ### Phạm vi triển khai theo từng phần của workshop

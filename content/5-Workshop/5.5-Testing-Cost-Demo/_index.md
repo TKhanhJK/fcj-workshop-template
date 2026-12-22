@@ -93,6 +93,6 @@ fields @timestamp, @logStream, @message
 
 {{% notice info %}}
 **Product Demo & Automated Test Verification:**
-- **Live Demo / Video:** *(To be updated with active Live Demo URL or YouTube Unlisted Demo Video link)*
+- **Demo Video (Google Drive):** [Watch GoldPulse AWS Live Demo Video](https://drive.google.com/file/d/1CeLKEYnoqMYVeH1RjeORmffro1xcE315/view?usp=sharing)
 - **Repository automated tests** (`npm run lint`, `npm run typecheck`, `npm test`): **49/49 test suites (295 tests) PASS** covering Web API, Crawler, Database, `aws-lambda-cron.test.ts`, and `aws-infrastructure.test.ts`.
 {{% /notice %}}

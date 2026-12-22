@@ -17,7 +17,7 @@ In **`ap-southeast-1` (Singapore)**, the **GoldPulse** platform is provisioned e
 
 All **6 scheduled workloads** (gold price crawling, coffee price crawling, AI news sentiment ingestion, morning/evening digest delivery, and OHLC historical rollup) are decoupled into **Amazon EventBridge Scheduler** invoking **AWS Lambda (`goldpulse-prod-cron-trigger`)**, protected by an **Amazon SQS Dead-Letter Queue**. All sensitive secrets are stored as KMS-encrypted `SecureString` entries in **AWS SSM Parameter Store**, EC2 administration runs with zero SSH port 22 exposure via **SSM Session Manager**, and observability is centralized through **Amazon CloudWatch Logs Insights + 3 Alarms → Amazon SNS Email**. Price feeds, quantitative forecasts, and AI Assistant responses are provided strictly for informational purposes and do not constitute financial investment advice.
 
-- **Live Demo (Amazon EC2 + Elastic IP)**: *(To be updated with active URL or YouTube Unlisted Demo Video link)*
+- **Demo Video (Google Drive)**: [Watch GoldPulse AWS Live Demo Video](https://drive.google.com/file/d/1CeLKEYnoqMYVeH1RjeORmffro1xcE315/view?usp=sharing)
 - **AWS Deployment Source Code (GitHub)**: [https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop](https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop)
 
 ### Workshop Implementation Breakdown

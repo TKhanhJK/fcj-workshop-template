@@ -16,6 +16,7 @@ pre: " <b> 5. </b> "
 | **Integrated AWS Services** | 10 core services + AWS IAM (VPC, EC2 + EIP, ECR, RDS PostgreSQL 16.16, Lambda, EventBridge Scheduler, SQS DLQ, SSM Parameter Store & Session Manager, CloudWatch, SNS, IAM) |
 | **GitHub Repository** | [https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop](https://github.com/TKhanhJK/GoldPulse-AWS-Workshop/tree/aws-workshop) |
 | **AWS Pricing Calculator** | [GoldPulse AWS Workshop (ap-southeast-1)](https://calculator.aws/#/estimate?id=b924b1bc6c5d9fd45d6cd434011f56df9a455ddb) ($37.27/month On-Demand \| \~$0.00–$3.65/month Free Tier) |
+| **Demo Video** | [Watch GoldPulse AWS Live Demo Video (Google Drive)](https://drive.google.com/file/d/1CeLKEYnoqMYVeH1RjeORmffro1xcE315/view?usp=sharing) |
 | **Estimated Duration** | 45 – 60 minutes (including provisioning 4 stacks, verification, and resource cleanup) |
 
 {{% notice info %}}
