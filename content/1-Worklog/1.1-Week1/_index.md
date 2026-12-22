@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Week 1 Worklog"
 date: 2026-10-05
 weight: 1
